@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>BNC Field House | The Field House List</title>
+<style>
+:root{color-scheme:light;--ink:#201912;--gold:#f6bc48;--paper:#fbf4e9;--muted:#695d50;--line:#e1d5c5;--dark:#201711}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid #15759a;outline-offset:4px}
+.wrap{width:min(1110px,calc(100% - 40px));margin-inline:auto}
+.top{background:#17110d;color:#fff9ed;border-bottom:1px solid #513d29}
+.top .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-grid;line-height:1;text-decoration:none;text-transform:uppercase;color:var(--gold);width:max-content;font-weight:950;letter-spacing:.055em}
+.brand strong{font-size:1.65rem;letter-spacing:.10em}
+.brand small{margin-top:4px;font-size:.65rem;color:#fff9ed}
+.top nav{display:flex;gap:clamp(12px,3vw,34px);font-size:.86rem}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.hero{background:#2b1c13;color:#fff9ed;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#21150feb,#21150f60 63%,#21150f35),url("https://img1.wsimg.com/isteam/ip/4dac20d4-0f5d-4db1-8c88-6eb10eb4a00b/fb_445452232976679_2048x1536.jpg/:/rs=w:1200") center 57%/cover}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,88px);align-items:center;padding-block:clamp(24px,5vw,68px)}
+.kicker{font-size:.76rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+.hero .kicker,.banner .kicker{color:var(--gold)}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.6rem,6.6vw,6.1rem);letter-spacing:-.068em;line-height:.95;margin-bottom:18px}
+h1 span{color:var(--gold)}
+h2{font-size:clamp(1.8rem,4vw,3.15rem);line-height:1.07;letter-spacing:-.04em;margin-bottom:14px}
+h3{line-height:1.17;margin-bottom:12px}
+.lead{max-width:32ch;margin-bottom:0;font-size:clamp(1rem,1.7vw,1.18rem)}
+.panel{background:#fffaf1;border-radius:18px;color:var(--ink);padding:clamp(18px,3vw,30px);box-shadow:0 14px 50px #0005}
+.panel h2{font-size:1.65rem;margin-bottom:10px}
+.field{display:block;font-size:.88rem;font-weight:750;margin-bottom:9px}
+.field span{font-weight:500;color:var(--muted);font-size:.77rem;margin-left:4px}
+.field input{display:block;width:100%;margin-top:3px;padding:9px 12px;border:1px solid #a69b8e;border-radius:7px;background:#fff;color:var(--ink);font:inherit;font-weight:450}
+.consent{display:flex;align-items:flex-start;gap:7px;font-size:.84rem;margin:11px 0}
+.consent input{margin-top:.33em;accent-color:#755013}
+.button{display:inline-block;border:0;border-radius:8px;padding:11px 17px;background:var(--gold);color:#231709;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.button:hover{background:#ffd378}
+.panel .button{width:100%;text-align:center}
+.fine{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+.demo{border-top:1px solid var(--line);padding-top:8px}
+.section{padding-block:clamp(42px,7vw,82px)}
+.section + .section{border-top:1px solid var(--line)}
+.intro{color:var(--muted);max-width:67ch;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:#fffaf1;border:1px solid var(--line);border-top:4px solid #b6751a;border-radius:10px;padding:22px}
+dl,dd{margin:0}
+dt{font-size:.78rem;font-weight:820;text-transform:uppercase;letter-spacing:.06em;margin-top:14px}
+dd{color:#564b40;margin-top:3px}
+.mail{max-width:800px;margin-inline:auto;background:#fff;border:1px solid #e1d6cb;border-radius:15px;overflow:hidden;box-shadow:0 16px 40px #341b1014}
+.inbox{display:flex;justify-content:space-between;gap:12px;background:#eee8df;padding:11px clamp(16px,4vw,26px);font-weight:700;font-size:.84rem}
+.meta{padding:18px clamp(16px,4vw,30px);border-bottom:1px solid #e7ddd0}
+.meta h3{font-size:1.35rem;margin-bottom:8px}
+.meta p{margin:0;font-size:.85rem;color:#574c40}
+.banner,.mail-footer{background:var(--dark);color:#fff5e5}
+.banner,.message,.mail-footer{padding:clamp(20px,5vw,40px)}
+.banner h3{margin:0;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.05em}
+.message p{max-width:62ch}
+.mail-footer address{font-style:normal;margin:12px 0}
+.mail-footer .links{display:flex;flex-wrap:wrap;gap:8px 19px;margin-top:12px;font-size:.87rem}
+.mail-footer a{color:#ffe09d}
+.mail-footer p{margin:8px 0 0;font-size:.88rem}
+.mail-footer .fine{color:#efe0cc}
+dialog{width:min(460px,calc(100% - 32px));border:1px solid var(--line);border-radius:15px;padding:24px;background:#fffaf1;color:var(--ink)}
+dialog::backdrop{background:#150e09b0}
+@media(max-width:760px){.hero .wrap,.grid{grid-template-columns:1fr}.hero .wrap{gap:18px}h1 br{display:none}.top .wrap{min-height:60px}.top nav{font-size:.78rem}.top nav a:first-child{display:none}}
+@media(max-width:350px){.wrap{width:calc(100% - 24px)}.top nav{gap:8px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#signup" aria-label="BNC Field House sign-up"><strong>BNC</strong><small>Field House</small></a>
+    <nav aria-label="Page sections"><a href="#signup">Sign up</a><a href="#strategy">List strategy</a><a href="#preview">Email preview</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="signup" aria-labelledby="signup-title">
+    <div class="wrap">
+      <div>
+        <p class="kicker">BNC Field House · Ames, Iowa</p>
+        <h1 id="signup-title">Get on<br> <span>the list.</span></h1>
+        <p class="lead">Get a $5 food coupon as soon as you confirm your email. Then get the scoop on wing nights, watch parties, and what’s coming up on Welch.</p>
+      </div>
+      <div class="panel">
+        <h2>Join the Field House List</h2>
+        <!-- Add the email platform's hosted HTTPS form action and field mapping here.
+             Enable confirmation, the welcome automation, and source tracking in the platform. -->
+        <form id="join-form" method="post" aria-describedby="expectations demo-note">
+          <label class="field">Email address <span>Required</span><input id="join-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required></label>
+          <label class="field">First name <span>Optional</span><input name="first_name" type="text" autocomplete="given-name" maxlength="60" placeholder="Your first name"></label>
+          <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to receive marketing emails from BNC Field House. <strong>Required</strong></span></label>
+          <input type="hidden" name="source" value="website">
+          <button class="button" type="submit" disabled>Send my confirmation</button>
+        </form>
+        <p class="fine" id="expectations">Confirm first, then get your coupon and up to two emails per month with food specials and events. No spam. We never sell your email, and you can unsubscribe anytime. <a href="https://bncfieldhouse.com/privacy-policy">Privacy policy</a></p>
+        <p class="fine demo" id="demo-note">Class project demo. Use any sample address. No email is sent or stored, and the proposed offer is for preview only.</p>
+        <p id="signup-status" role="status" class="fine" hidden></p>
+        <noscript><p class="fine">Enable JavaScript to try the classroom sign-up demo.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="strategy" aria-labelledby="strategy-title">
+    <div class="wrap">
+      <h2 id="strategy-title">List-building strategy</h2>
+      <p class="intro">Send each group to the same opt-in form with a source tag. Count confirmed subscribers by source, and send the welcome offer only after they click the confirmation link. Keep purchases and event admission separate from email consent.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Dine-in guests</h3>
+          <dl>
+            <dt>Where we collect it</dt><dd>Servers point guests to a QR code on the check presenter. It opens the sign-up form tagged <i>dine-in</i>.</dd>
+            <dt>Immediate value</dt><dd>Send a $5 food coupon for their next visit as soon as they confirm.</dd>
+            <dt>Long-term value</dt><dd>Send returning guests food specials and occasional subscriber-only offers that give them a reason to come back.</dd>
+          </dl>
+        </article>
+        <article class="card">
+          <h3>Iowa State students</h3>
+          <dl>
+            <dt>Where we collect it</dt><dd>Reach students through organic Instagram Stories and reposts from student organizations. A link sticker opens the form tagged <i>campus</i>.</dd>
+            <dt>Immediate value</dt><dd>Send the $5 food coupon plus a mobile-friendly roundup of budget-friendly weekday food specials after confirmation.</dd>
+            <dt>Long-term value</dt><dd>Share deals students can plan around and give subscribers a heads-up before Iowa State watch parties.</dd>
+          </dl>
+        </article>
+        <article class="card">
+          <h3>Local live-music fans</h3>
+          <dl>
+            <dt>Where we collect it</dt><dd>Put a QR code near the stage and ask performers to share it in their event posts. Both link to the form tagged <i>live-music</i>.</dd>
+            <dt>Immediate value</dt><dd>Send the $5 food coupon and next month’s show calendar after confirmation.</dd>
+            <dt>Long-term value</dt><dd>Give subscribers first notice of new show dates and occasional reminders for upcoming performances.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="preview" aria-labelledby="preview-title">
+    <div class="wrap">
+      <h2 id="preview-title">Mailbox preview</h2>
+      <p class="intro">A Wednesday wing-night email for the full confirmed list, sent a few months after launch.</p>
+      <article class="mail" aria-labelledby="subject">
+        <div class="inbox"><span>‹ Inbox</span><span>Campaign preview</span></div>
+        <header class="meta">
+          <h3 id="subject">Wednesday Wings at BNC</h3>
+          <p><strong>From:</strong> BNC Field House</p>
+          <p><strong>To:</strong> Field House List subscriber</p>
+        </header>
+        <div class="banner"><p class="kicker">Wednesday at BNC</p><h3>50¢ boneless wings</h3></div>
+        <div class="message">
+          <p>Hi [First Name],</p>
+          <p>Bring a friend and grab 50¢ boneless wings this Wednesday at BNC Field House. We’re right on Welch Avenue, so it’s an easy stop for dinner after class or work.</p>
+          <p>Check our weekly event lineup before you head over. See you Wednesday!</p>
+          <a class="button" href="https://bncfieldhouse.com/events">See BNC’s weekly lineup</a>
+          <p class="fine">Landing page · BNC Field House <a href="https://bncfieldhouse.com/events">Events</a></p>
+        </div>
+        <footer class="mail-footer">
+          <a class="brand" href="https://bncfieldhouse.com/" aria-label="BNC Field House website"><strong>BNC</strong><small>Field House</small></a>
+          <p>Good food. Good games. Right on Welch.</p>
+          <address>206 Welch Ave, Ames, IA 50014<br><a href="mailto:Bncfieldhouse@gmail.com">Bncfieldhouse@gmail.com</a></address>
+          <nav class="links" aria-label="BNC social media"><a href="https://www.instagram.com/bncfieldhouse/">Instagram</a><a href="https://www.facebook.com/366387467549823">Facebook</a></nav>
+          <p class="fine">You received this email because you confirmed your Field House List subscription.</p>
+          <nav class="links" aria-label="Email footer">
+            <a href="https://bncfieldhouse.com/privacy-policy">Privacy policy</a>
+            <a id="forward" href="mailto:?subject=Wednesday%20Wings%20at%20BNC&amp;body=See%20the%20weekly%20lineup%3A%20https%3A%2F%2Fbncfieldhouse.com%2Fevents">Forward to a friend</a>
+            <a id="unsubscribe" href="#unsubscribe-preview"><strong>Unsubscribe</strong></a>
+          </nav>
+        </footer>
+      </article>
+    </div>
+  </section>
+</main>
+<dialog id="confirmation" aria-labelledby="confirmation-title">
+  <p class="kicker">Confirmation email preview</p>
+  <h2 id="confirmation-title">Confirm your sign-up</h2>
+  <p>Click below to join the Field House List. Your $5 food coupon arrives after you confirm.</p>
+  <form method="dialog"><button class="button" value="confirm">Confirm my email</button> <button class="button" value="cancel">Cancel</button></form>
+</dialog>
+<dialog id="unsubscribe-preview" aria-labelledby="unsubscribe-title">
+  <h2 id="unsubscribe-title">Unsubscribe preview</h2>
+  <p>This shows where subscribers opt out. In the campaign, this link goes to the email platform’s unsubscribe page for that recipient.</p>
+  <form method="dialog"><button class="button">Close</button></form>
+</dialog>
+<script>
+const form = document.querySelector('#join-form');
+form.querySelector('button[type=submit]').disabled = false;
+const confirmation = document.querySelector('#confirmation');
+const status = document.querySelector('#signup-status');
+const source = new URLSearchParams(location.search).get('source');
+if (['dine-in', 'campus', 'live-music'].includes(source)) form.elements.source.value = source;
+
+form.addEventListener('submit', (event) => {
+  if (form.hasAttribute('action')) return;
+  event.preventDefault();
+  status.hidden = true;
+  confirmation.returnValue = 'cancel';
+  confirmation.showModal();
+});
+
+confirmation.addEventListener('close', () => {
+  if (confirmation.returnValue !== 'confirm') return;
+  const signupSource = form.elements.source.value;
+  form.reset();
+  form.elements.source.value = signupSource;
+  status.hidden = false;
+  status.textContent = 'Demo confirmation complete. Your sample $5 coupon code is BNC5.';
+});
+
+const unsubscribe = document.querySelector('#unsubscribe');
+unsubscribe.addEventListener('click', (event) => {
+  event.preventDefault();
+  document.querySelector('#unsubscribe-preview').showModal();
+});
+
+if (location.protocol === 'https:' || location.protocol === 'http:') {
+  const signup = new URL('#signup', location.href);
+  signup.search = '';
+  const message = 'Check out Wednesday wings at BNC Field House: https://bncfieldhouse.com/events\n\nJoin the Field House List: ' + signup.href;
+  document.querySelector('#forward').href = 'mailto:?subject=' + encodeURIComponent('Wednesday Wings at BNC') + '&body=' + encodeURIComponent(message);
+}
+</script>
+</body>
+</html>
